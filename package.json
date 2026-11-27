@@ -1,0 +1,13 @@
+{
+  "name": "craques-da-rua-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket room relay server for Craques da Rua",
+  "main": "craques-server.js",
+  "scripts": {
+    "start": "node craques-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
